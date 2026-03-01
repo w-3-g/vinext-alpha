@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/*
+ * TOLAR Back Office Portal
+ * Theme: Classic Blue + Soft White
+ * Design: Professional, Classic, Straightforward
+ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+
+  /* Classic Blue palette */
+  --color-primary: #1a3a5c;
+  --color-primary-foreground: #ffffff;
+  --color-primary-light: #2a5a8c;
+  --color-primary-dark: #0f2440;
+  --color-primary-50: #eef4fa;
+  --color-primary-100: #d4e3f2;
+  --color-primary-200: #a9c7e5;
+  --color-primary-300: #7eabd8;
+  --color-primary-400: #4e8bc7;
+  --color-primary-500: #2a6aad;
+  --color-primary-600: #1a3a5c;
+  --color-primary-700: #142d48;
+  --color-primary-800: #0f2134;
+  --color-primary-900: #091520;
+
+  /* Semantic colors */
+  --color-success: #2e7d4f;
+  --color-success-light: #e8f5e9;
+  --color-warning: #c77c14;
+  --color-warning-light: #fff8e1;
+  --color-danger: #c62828;
+  --color-danger-light: #fce4ec;
+  --color-info: #1565c0;
+  --color-info-light: #e3f2fd;
+
+  /* Surface colors */
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f8f9fb;
+  --color-surface-hover: #f0f2f5;
+
+  /* Border */
+  --color-border: #e2e5ea;
+  --color-border-light: #eef0f3;
+
+  /* Sidebar */
+  --color-sidebar: #0f2440;
+  --color-sidebar-foreground: #c8d6e5;
+  --color-sidebar-hover: #1a3a5c;
+  --color-sidebar-active: #2a5a8c;
+
+  /* Muted */
+  --color-muted: #6b7a8d;
+  --color-muted-foreground: #8896a6;
+}
+
+:root {
+  --background: #f8f9fb;
+  --foreground: #1e293b;
+  --radius: 0.5rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter, "Inter", system-ui, -apple-system, sans-serif);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c8d6e5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8896a6;
+}
